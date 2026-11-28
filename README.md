@@ -266,26 +266,6 @@ Built the official website for **Renaissance '26** (E-Cell, 26–27 Oct 2026).
 
 ---
 
-## Current Focus
-
-```yaml
-learning:
-  - Android development with Kotlin and Jetpack Compose
-  - Advanced LangGraph and agent orchestration
-  - Data Structures & Algorithms in Java
-building:
-  - Full-stack MERN and Next.js applications
-  - AI agents with human-in-the-loop control
-exploring:
-  - MCP (Model Context Protocol) and tool-using agents
-  - Code analysis and developer tooling
-open_to:
-  - Software engineering internships
-  - Hackathons and open-source collaboration
-```
-
----
-
 ## Connect
 
 <div align="center">
