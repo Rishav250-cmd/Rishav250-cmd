@@ -35,12 +35,6 @@ I am a Mechanical Engineering student at **MNNIT Allahabad** who builds producti
 
 I approach projects with a product engineering mindset: role-based access, validated booking flows, review and retry loops for LLM output, and a clean developer experience. I am currently learning Android development with Kotlin alongside my web and AI work.
 
-**Open To**
-
-- Internships in software engineering, full-stack web development and AI/agent engineering
-- Hackathons and open-source collaboration
-- Team projects in web and AI
-
 ---
 
 ## Tech Stack
