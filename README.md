@@ -92,7 +92,7 @@ I approach projects with a product engineering mindset: role-based access, valid
 
 ## Featured Projects
 
-<details open>
+<details>
 <summary><b>Nebula | Interactive Dependency Graph Explorer</b></summary>
 
 <br/>
