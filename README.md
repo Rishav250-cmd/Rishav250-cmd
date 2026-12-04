@@ -208,7 +208,6 @@ Built the official website for **Renaissance '26** (E-Cell, 26–27 Oct 2026).
 
 - Developed the site with Next.js, React.js and TypeScript
 - Styled the interface with Tailwind CSS and used Node.js for server-side functionality
-- Integrated Google authentication (GAuth) and the Razorpay payment gateway for secure sign-in and payments
 - The website attracted around 4,000–5,000 visitors
 
 ![Next.js](https://img.shields.io/badge/Next.js-312E81?style=flat-square&logo=nextdotjs&logoColor=white)
