@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Rishav%20Dev&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20AI%20Agents&descAlignY=60&descSize=20" width="100%" />
 
 <a href="https://github.com/Rishav250-cmd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Developer+%7C+MERN+%26+Next.js;AI+Agent+Builder+%7C+LangGraph+%26+LangChain;Data+Structures+%26+Algorithms+in+Java;B.Tech+%40+MNNIT+Allahabad" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Developer+%7C+MERN+%26+Next.js;AI+Agent+Builder+%7C+LangGraph+%26+LangChain+%26MCP;Data+Structures+%26+Algorithms+in+Java;B.Tech+%40+MNNIT+Allahabad" alt="Typing SVG" />
 </a>
 
 <br/><br/>
